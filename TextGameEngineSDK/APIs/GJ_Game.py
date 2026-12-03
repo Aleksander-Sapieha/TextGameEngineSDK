@@ -70,6 +70,4 @@ class GJ_Game:
         req = urllib.request.Request(post_url, method="POST")
         response = urllib.request.urlopen(req)
         return json.loads(response.read().decode("utf-8"))
-
-if __name__ == "__main__":
-    pass
+    
