@@ -172,17 +172,3 @@ def brainfuck_interpreter(code, input_func=input, output_func=print):
         # Return from function
         if pc >= code_len and call_stack:
             pc = call_stack.pop() + 1
-
-
-
-
-file = sys.argv[1]
-
-if(file):
-    with open(file) as bfpp_code:
-        load_plugins()
-        brainfuck_interpreter(bfpp_code)
-    
-
-else:
-    print("Usage: bffpp [filename]")

@@ -14,6 +14,3 @@ _lib.run.restype = ctypes.c_int
 def run(path):
     """Execute a Brainfuck++ program from a file."""
     return _lib.run(str(path).encode("utf-8"))
-
-if __name__ == "__main__":
-    run("test.bfppp")

@@ -2,7 +2,6 @@ import select
 import subprocess
 import time
 import sys
-import requests
 import os
 
 import TextGameEngineSDK.sourceaudio as sourceaudio
