@@ -1,5 +1,5 @@
 import bf
 
-def run_brainfuck_code(code):
+def run(code):
     interpreter = bf.BrainfuckInterpreter(code)
     interpreter.run()

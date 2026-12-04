@@ -25,8 +25,6 @@ except ImportError:
 
 audio = sourceaudio.Audio()
 
-
-
 def play_intro(name, songPath):
     subprocess.call('cls' if os.name == "nt" else "clear", shell=True)
     print(f"Game created by {name}")

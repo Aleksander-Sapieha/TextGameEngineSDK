@@ -172,3 +172,8 @@ def brainfuck_interpreter(code, input_func=input, output_func=print):
         # Return from function
         if pc >= code_len and call_stack:
             pc = call_stack.pop() + 1
+
+def run(path, input_func=input, output_func=print):
+    with open(path) as f:
+        code = f.read()
+    brainfuck_interpreter(code, input_func=input_func, output_func=output_func)
